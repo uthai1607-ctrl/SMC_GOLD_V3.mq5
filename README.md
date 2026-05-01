@@ -1,0 +1,1 @@
+# SMC_GOLD_V3.mq5
